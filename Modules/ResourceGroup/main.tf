@@ -1,4 +1,4 @@
 resource "azurerm_resource_group" "example" {
-  name     = "example"
-  location = "West Europe"
+  name     = "${var.base_name}RG"
+  location = var.location
 }
