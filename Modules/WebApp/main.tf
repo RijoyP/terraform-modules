@@ -1,12 +1,22 @@
-resource "azurerm_app_service" "webapp" {
-  name                = var.webapp.name
+resource "azurerm_linux_web_app" "web_app" {
+  name                = var.web_app_name
   location            = azurerm_resource_group.rg.location
   resource_group_name = azurerm_resource_group.rg.name
-  app_service_plan_id = azurerm_app_service_plan.asp.id
+  service_plan_id     = azurerm_app_service_plan.app_service_plan.id
+  https_only          = true
 
   site_config {
-    linux_fx_version = var.webapp.runtime
+    linux_fx_version = var.application_stack  # Example: "DOTNETCORE|6.0"
   }
 
-  os_type = var.webapp.os_type
+  app_settings = {
+    "WEBSITE_RUN_FROM_PACKAGE" = "1"
+  }
+
+  identity {
+    type = "SystemAssigned"
+  }
+
+  # VNet Integration
+  vnet_route_all_enabled = var.vnet_route_all_enabled
 }
