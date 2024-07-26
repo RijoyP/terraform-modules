@@ -11,7 +11,7 @@ resource "azurerm_private_dns_zone_virtual_network_link" "dnslink" {
 }
 
 resource "azurerm_private_dns_a_record" "dnsrecord" {
-  name                = var.storage_account_name
+  name                = var.resource_name
   zone_name           = azurerm_private_dns_zone.dnz.name
   resource_group_name = azurerm_resource_group.rg.name
   ttl                 = 3600
