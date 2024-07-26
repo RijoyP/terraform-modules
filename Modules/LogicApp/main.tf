@@ -6,12 +6,12 @@ resource "azurerm_logic_app_standard" "logic_app" {
   storage_account_name        = azurerm_storage_account.storage.storage_account_name
   storage_account_access_key  = azurerm_storage_account.storage.storage_account_access_key
 
-  workflow {
-    definition = var.definition
-    parameters = var.parameters
-  }
-
   identity {
     type = "SystemAssigned"
+  }
+
+  app_settings {
+      "FUNCTIONS_WORKER_RUNITME"     = "node"
+      "WEBSITE_NODE_DEFAULT_VERSION" = "~18"
   }
 }
