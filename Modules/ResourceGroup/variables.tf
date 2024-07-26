@@ -1,6 +1,6 @@
-variable "base_name" {
+variable "resource_group_name" {
    type = string
-   description = "base name for all resource"
+   description = "resource group name"
 }
 
 variable "location" {
