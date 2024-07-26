@@ -4,10 +4,14 @@ variable "subnet_id" {
 }
 
 variable "private_endpoint_name" {
-  description = "Resource ID of the Web App"
+  description = "private endpoint name"
   type        = string
 }
 
+variable "private_endpoint_service_name" {
+  description = "private endpoint service name"
+  type        = string
+}
 variable "resource_id" {
   description = "Resource ID of the Storage Account"
   type        = string
