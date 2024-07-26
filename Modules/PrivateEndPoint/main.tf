@@ -5,7 +5,7 @@ resource "azurerm_private_endpoint" "pe" {
   subnet_id           = var.subnet_id
 
   private_service_connection {
-    name                           = "webapp-psc"
+    name                           = var.private_endpoint_service_name
     private_connection_resource_id = var.resource_id
     subresource_names              = [var.sub_resource_name]
     is_manual_connection           = false
