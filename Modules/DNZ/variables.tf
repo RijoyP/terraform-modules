@@ -17,3 +17,9 @@ variable "resource_group_name" {
   description = "Name of the Resource Group"
   type        = string
 }
+
+variable "private_ip_address" {
+  description = "Private IP Address"
+  type        = string
+}
+
