@@ -18,11 +18,6 @@ variable "storage_account_name" {
   type        = string
 }
 
-variable "sku_name" {
-  description = "Sku of the Storage Account"
-  type        = string
-}
-
 variable "storage_account_access_key" {
   description = "Storage Account access key"
   type        = string
