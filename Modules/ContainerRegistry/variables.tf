@@ -13,7 +13,7 @@ variable "resource_group_location" {
   type        = string
 }
 
-variable "cr_sku" {
+variable "acr_sku" {
   description = "Container Registry cr_sku"
   type        = string
 }
