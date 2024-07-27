@@ -5,7 +5,7 @@ resource "azurerm_app_service_plan" "asp" {
   kind                = "Linux"
   
   sku {
-    tier = var.tier
-    size = var.size
+    tier = var.sku_tier
+    size = var.sku_size
   }
 }
