@@ -14,7 +14,8 @@ resource "azurerm_linux_web_app" "web_app" {
   }
 
   identity {
-    type = "SystemAssigned"
+    type          = "UserAssigned",
+    identity_ids  = [azurerm_role_assignment.identity.id]
   }
 
   # VNet Integration
