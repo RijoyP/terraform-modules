@@ -1,7 +1,7 @@
 resource "azurerm_private_endpoint" "pe" {
   name                = var.private_endpoint_name
-  location            = azurerm_resource_group.rg.location
-  resource_group_name = azurerm_resource_group.rg.name
+  location            = var.resource_group_location
+  resource_group_name = var.resource_group_name
   subnet_id           = var.subnet_id
 
   private_service_connection {
