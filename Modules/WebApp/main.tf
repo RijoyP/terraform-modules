@@ -14,7 +14,7 @@ resource "azurerm_linux_web_app" "web_app" {
   }
 
   identity {
-    type          = "UserAssigned",
+    type          = "UserAssigned"
     identity_ids  = [azurerm_role_assignment.identity.id]
   }
 
