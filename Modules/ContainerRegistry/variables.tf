@@ -12,3 +12,8 @@ variable "resource_group_location" {
   description = "Location of the Resource Group"
   type        = string
 }
+
+variable "cr_sku" {
+  description = "Container Registry cr_sku"
+  type        = string
+}
