@@ -3,12 +3,12 @@ variable "app_service_plan_name" {
   type        = string
 }
 
-variable "tier" {
+variable "sku_tier" {
   description = "Name of the App Service Plan tier"
   type        = string
 }
 
-variable "size" {
+variable "sku_size" {
   description = "Name of the App Service Plan size"
   type        = string
 }
