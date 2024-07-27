@@ -12,3 +12,8 @@ variable "resource_group_location" {
   description = "Location of the Resource Group"
   type        = string
 }
+
+variable "storage_account_tier" {
+  description = "Tier of the Storage Account"
+  type        = string
+}
