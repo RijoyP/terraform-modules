@@ -18,6 +18,11 @@ variable "storage_account_name" {
   type        = string
 }
 
+variable "app_service_plan_id" {
+  description = "App service of the Storage Account Name"
+  type        = string
+}
+
 variable "storage_account_access_key" {
   description = "Storage Account access key"
   type        = string
