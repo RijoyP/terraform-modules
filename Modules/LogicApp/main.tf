@@ -7,7 +7,8 @@ resource "azurerm_logic_app_standard" "logic_app" {
   storage_account_access_key  = azurerm_storage_account.storage.storage_account_access_key
 
   identity {
-    type = "SystemAssigned"
+    type          = "UserAssigned",
+    identity_ids  = [azurerm_role_assignment.identity.id]
   }
 
   app_settings = {
