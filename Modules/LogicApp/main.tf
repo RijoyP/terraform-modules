@@ -4,6 +4,7 @@ resource "azurerm_logic_app_standard" "logic_app" {
   location                    = var.resource_group_location
   storage_account_name        = var.storage_account_name
   storage_account_access_key  = var.storage_account_access_key
+  app_service_plan_id         = var.app_service_plan_id
 
   identity {
     type          = "UserAssigned"
