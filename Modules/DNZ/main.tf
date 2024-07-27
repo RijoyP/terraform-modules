@@ -15,6 +15,6 @@ resource "azurerm_private_dns_a_record" "dnsrecord" {
   zone_name           = azurerm_private_dns_zone.dnz.name
   resource_group_name = var.resource_group_name
   ttl                 = 3600
-  records             = [azurerm_private_endpoint.pe.private_service_connection[0].private_ip_address]
+  records             = [var.private_ip_address]
 }
 
