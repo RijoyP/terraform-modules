@@ -8,7 +8,7 @@ resource "azurerm_logic_app_standard" "logic_app" {
 
   identity {
     type          = "UserAssigned"
-    identity_ids  = [azurerm_role_assignment.identity.id]
+    identity_ids  = [identity_ids]
   }
 
   app_settings = {
