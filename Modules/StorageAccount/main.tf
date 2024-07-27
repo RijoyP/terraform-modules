@@ -6,4 +6,5 @@ resource "azurerm_storage_account" "storage" {
   account_replication_type = "LRS"
 
   shared_access_key_enabled = false
+  public_network_access_enabled = false
 }
