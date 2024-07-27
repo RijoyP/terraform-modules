@@ -22,3 +22,10 @@ variable "storage_account_access_key" {
   description = "Storage Account access key"
   type        = string
 }
+
+variable "identity_ids" {
+  description = "User idenity id"
+  type        = string
+}
+
+
