@@ -20,5 +20,4 @@ resource "azurerm_linux_web_app" "web_app" {
   }
 
   # VNet Integration
-  vnet_route_all_enabled = var.vnet_route_all_enabled
 }
