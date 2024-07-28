@@ -24,6 +24,11 @@ variable "vnet_route_all_enabled" {
   default     = false
 }
 
+variable "service_plan_id" {
+  description = "App service of the Storage Account Name"
+  type        = string
+}
+
 
 variable "identity_ids" {
   description = "User idenity id"
