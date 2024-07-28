@@ -40,8 +40,7 @@ variable "principle_id" {
   type        = string
 }
 
-variable "login_server"
-{
+variable "login_server"{
   description = "Container Registyr server url"
   type        = string
 }
