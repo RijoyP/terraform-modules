@@ -3,7 +3,7 @@ variable "app_service_plan_name" {
   type        = string
 }
 
-variable "sku_tier" {
+variable "os_type" {
   description = "Name of the App Service Plan tier"
   type        = string
 }
