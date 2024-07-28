@@ -13,3 +13,14 @@ variable "vnet_route_all_enabled" {
   type        = bool
   default     = false
 }
+
+
+variable "identity_ids" {
+  description = "User idenity id"
+  type        = string
+}
+
+variable "virtual_network_subnet_id" {
+  description = "vnet integration"
+  type        = string
+}
