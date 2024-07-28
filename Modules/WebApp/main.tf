@@ -19,5 +19,4 @@ resource "azurerm_linux_web_app" "web_app" {
     identity_ids  = [var.identity_ids]
   }
 
-  # VNet Integration
 }
