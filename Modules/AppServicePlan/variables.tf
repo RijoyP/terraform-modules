@@ -8,7 +8,7 @@ variable "os_type" {
   type        = string
 }
 
-variable "sku_size" {
+variable "sku_name" {
   description = "Name of the App Service Plan size"
   type        = string
 }
