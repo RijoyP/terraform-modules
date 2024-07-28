@@ -15,7 +15,6 @@ resource "azurerm_linux_web_app" "web_app" {
   }
 
   app_settings = {
-    "WEBSITES_ENABLE_APP_SERVICE_STORAGE" = "false"
     "DOCKER_REGISTRY_SERVER_URL"          = var.login_server
   }
   identity {
