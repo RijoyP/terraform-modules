@@ -36,9 +36,16 @@ variable "identity_ids" {
 }
 
 variable "principle_id" {
-  description = "User idenity id"
+  description = "User principle id"
   type        = string
 }
+
+variable "login_server"
+{
+  description = "Container Registyr server url"
+  type        = string
+}
+
 
 variable "virtual_network_subnet_id" {
   description = "vnet integration"
