@@ -3,6 +3,16 @@ variable "web_app_name" {
   type        = string
 }
 
+variable "resource_group_name" {
+  description = "Name of the Resource Group"
+  type        = string
+}
+
+variable "resource_group_location" {
+  description = "Location of the Resource Group"
+  type        = string
+}
+
 variable "application_stack" {
   description = "The application stack to use for the Linux Web App"
   type        = string
