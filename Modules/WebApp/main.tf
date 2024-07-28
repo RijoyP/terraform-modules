@@ -11,7 +11,7 @@ resource "azurerm_linux_web_app" "web_app" {
     minimum_tls_version = "1.2"
     vnet_route_all_enabled = var.vnet_route_all_enabled
     container_registry_use_manage_identity = true
-    container_registry_managed_identity_client_id = var.principle_id
+    container_registry_managed_identity_client_id = var.principal_id
   }
 
   app_settings = {
