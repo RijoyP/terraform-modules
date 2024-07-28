@@ -1,4 +1,4 @@
-resource "azurerm_service_plan" "example" {
+resource "azurerm_service_plan" "asp" {
   name                = var.app_service_plan_name
   resource_group_name = var.resource_group_name
   location            = var.resource_group_location
