@@ -5,6 +5,6 @@ resource "azurerm_storage_account" "storage" {
   account_tier             = var.storage_account_tier
   account_replication_type = "LRS"
 
-  shared_access_key_enabled = false
+  shared_access_key_enabled = true
   public_network_access_enabled = false
 }
