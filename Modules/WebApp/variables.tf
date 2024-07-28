@@ -35,8 +35,8 @@ variable "identity_ids" {
   type        = string
 }
 
-variable "principle_id" {
-  description = "User principle id"
+variable "principal_id" {
+  description = "User principal id"
   type        = string
 }
 
