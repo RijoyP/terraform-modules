@@ -8,13 +8,16 @@ resource "azurerm_linux_web_app" "web_app" {
   public_network_access_enabled = false
 
   site_config {
-    linux_fx_version = var.application_stack  # Example: "DOTNETCORE|6.0"
+    minimum_tls_version = "1.2"
+    vnet_route_all_enabled = true
+    container_registry_use_manage_identity = true
+    container_registry_managed_identity_client_id = var.principle_id
   }
 
   app_settings = {
-    "WEBSITE_RUN_FROM_PACKAGE" = "1"
+    "WEBSITES_ENABLE_APP_SERVICE_STORAGE" = "false"
+    "DOCKER_REGISTRY_SERVER_URL"          = var.login_server"
   }
-
   identity {
     type          = "UserAssigned"
     identity_ids  = [var.identity_ids]
