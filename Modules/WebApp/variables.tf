@@ -35,6 +35,11 @@ variable "identity_ids" {
   type        = string
 }
 
+variable "principle_id" {
+  description = "User idenity id"
+  type        = string
+}
+
 variable "virtual_network_subnet_id" {
   description = "vnet integration"
   type        = string
