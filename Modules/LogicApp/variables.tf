@@ -33,4 +33,8 @@ variable "identity_ids" {
   type        = string
 }
 
+variable "virtual_network_subnet_id" {
+  description = "vnet integration"
+  type        = string
+}
 
