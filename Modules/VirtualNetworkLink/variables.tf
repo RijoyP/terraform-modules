@@ -1,3 +1,8 @@
+variable "name" {
+  description = "name of the virtual network link"
+  type        = string
+}
+
 variable "virtual_network_id" {
   description = "ID of the virtual network"
   type        = string
