@@ -1,8 +1,8 @@
 resource "azurerm_kubernetes_cluster" "example" {
-  name                = "example-aks-cluster"
+  name                = var.cluster_name
   location            = var.resource_group_location
   resource_group_name = var.resource_group_name
-  dns_prefix          = "exampleaks"
+  dns_prefix          = var.dns_prefix
 
   default_node_pool {
     name            = var.node_pool_name
