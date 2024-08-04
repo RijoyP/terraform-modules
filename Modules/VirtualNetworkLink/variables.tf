@@ -8,8 +8,8 @@ variable "dns_name" {
   type        = string
 }
 
-variable "resource_name" {
-  description = "Name of the Resource"
+variable "private_dns_name" {
+  description = "private dns name of Resource"
   type        = string
 }
 
