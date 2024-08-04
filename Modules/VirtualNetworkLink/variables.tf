@@ -3,11 +3,6 @@ variable "virtual_network_id" {
   type        = string
 }
 
-variable "dns_name" {
-  description = "Name of the dns"
-  type        = string
-}
-
 variable "private_dns_name" {
   description = "private dns name of Resource"
   type        = string
