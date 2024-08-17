@@ -25,7 +25,7 @@ variable "node_pool_name" {
 
 variable "node_pool_count" {
   description = "AKS node count"
-  type        = integer
+  type        = number
 }
 
 variable "node_vm_size" {
