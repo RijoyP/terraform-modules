@@ -28,3 +28,13 @@ resource "azurerm_user_assigned_identity" "workload_identity" {
   resource_group_name = var.resource_group_name
 }
 
+# Create Federated Identity Credential
+resource "azurerm_federated_identity_credential" "workload_identity" {
+  name                = "${var.cluster_name}-federated-credential"
+  resource_group_name = var.resource_group_name
+  parent_id           = azurerm_user_assigned_identity.workload_identity.id
+  audience            = ["api://AzureADTokenExchange"]
+  issuer              = azurerm_kubernetes_cluster.aks.oidc_issuer_url
+  subject             = "system:serviceaccount:default:workload-identity-sa"
+}
+
