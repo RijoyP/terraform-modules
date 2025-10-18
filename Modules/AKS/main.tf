@@ -20,3 +20,11 @@ resource "azurerm_kubernetes_cluster" "example" {
   workload_identity_enabled = true
  
 }
+
+# Create User Assigned Managed Identity for Workload Identity
+resource "azurerm_user_assigned_identity" "workload_identity" {
+  name                = "${var.cluster_name}-workload-identity"
+  location            = var.resource_group_location
+  resource_group_name = var.resource_group_name
+}
+
