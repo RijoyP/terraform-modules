@@ -1,4 +1,4 @@
-resource "azurerm_postgresql_flexible_database" "this" {
+resource "azurerm_postgresql_flexible_database" "psql" {
   name                = var.name
   resource_group_name = var.resource_group_name
   server_name         = var.server_name
