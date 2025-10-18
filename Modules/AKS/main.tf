@@ -1,4 +1,4 @@
-resource "azurerm_kubernetes_cluster" "example" {
+resource "azurerm_kubernetes_cluster" "aks" {
   name                = var.cluster_name
   location            = var.resource_group_location
   resource_group_name = var.resource_group_name
