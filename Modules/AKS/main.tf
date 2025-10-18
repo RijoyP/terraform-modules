@@ -14,5 +14,9 @@ resource "azurerm_kubernetes_cluster" "example" {
   identity {
     type = "SystemAssigned"
   }
+
+    # Enable workload identity
+  oidc_issuer_enabled       = true
+  workload_identity_enabled = true
  
 }
