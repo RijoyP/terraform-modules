@@ -2,7 +2,7 @@ resource "azurerm_postgresql_flexible_server" "psql" {
   name                   = var.name
   location               = var.location
   resource_group_name    = var.resource_group_name
-  version                = "13"
+  version                = "16"
   administrator_login    = var.administrator_login
   administrator_password = var.administrator_login_password
   
@@ -22,12 +22,4 @@ resource "azurerm_postgresql_flexible_server_firewall_rule" "azure_services" {
   server_id        = azurerm_postgresql_flexible_server.psql.id
   start_ip_address = "0.0.0.0"
   end_ip_address   = "0.0.0.0"
-}
-
-# Create a default database
-resource "azurerm_postgresql_flexible_server_database" "default_db" {
-  name      = "default_db"
-  server_id = azurerm_postgresql_flexible_server.psql.id
-  charset   = "UTF8"
-  collation = "en_US.utf8"
 }
