@@ -5,21 +5,21 @@ resource "azurerm_kubernetes_cluster" "aks" {
   dns_prefix          = var.dns_prefix
 
   default_node_pool {
-    name            = var.node_pool_name
-    node_count      = var.node_pool_count
-    vm_size         = var.node_vm_size
-    vnet_subnet_id  = var.vnet_subnet_id
+    name           = var.node_pool_name
+    node_count     = var.node_pool_count
+    vm_size        = var.node_vm_size
+    vnet_subnet_id = var.vnet_subnet_id
   }
 
   identity {
     type = "SystemAssigned"
   }
 
-    # Enable workload identity
+  # Enable OIDC & Workload Identity
   oidc_issuer_enabled       = true
   workload_identity_enabled = true
- 
 }
+
 
 # Create User Assigned Managed Identity for Workload Identity
 resource "azurerm_user_assigned_identity" "workload_identity" {
