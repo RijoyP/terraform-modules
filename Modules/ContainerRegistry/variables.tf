@@ -18,10 +18,10 @@ variable "acr_sku" {
   type        = string
 }
 
-variable "principal_id" {
-  description = "AKS Principle Id"
-  type        = string
-}
+#variable "principal_id" {
+  #description = "AKS Principle Id"
+  #type        = string
+#}
 
 variable "admin_enabled" {
   description = "Admin Access Enabled"
