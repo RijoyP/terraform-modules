@@ -22,3 +22,13 @@ variable "principal_id" {
   description = "AKS Principle Id"
   type        = string
 }
+
+variable "admin_enabled" {
+  description = "Admin Access Enabled"
+  type        = bool
+}
+
+variable "public_access" {
+  description = "Public Access Enabled"
+  type        = bool
+}
