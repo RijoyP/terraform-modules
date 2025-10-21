@@ -17,3 +17,8 @@ variable "acr_sku" {
   description = "Container Registry cr_sku"
   type        = string
 }
+
+variable "principleid" {
+  description = "AKS Principle Id"
+  type        = string
+}
