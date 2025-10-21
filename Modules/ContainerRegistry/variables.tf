@@ -18,7 +18,7 @@ variable "acr_sku" {
   type        = string
 }
 
-variable "principleid" {
+variable "principal_id" {
   description = "AKS Principle Id"
   type        = string
 }
